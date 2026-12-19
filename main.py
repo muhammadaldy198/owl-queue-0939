@@ -2,12 +2,9 @@ import os
 import shutil
 from pathlib import Path
 
-# Sleepy owl barista, queue-of-mice mechanism. The owl is asleep
-# on its feet yet pouring a perfect heart, and the mice queue
-# with a cheese coin, so the joke reads at thumbnail size:
-# expert service, zero consciousness, loyal tiny customers,
-# unlike a lone owl with a crooked latte heart, which has no
-# second actor and no consequence in the frame.
+# Sleepy owl barista, receipt-chain mechanism. The owl sold
+# the latte slot and hands the mouse receipt #8841 while
+# pouring a perfect heart. Actor owl, victim mouse customer.
 SRC = Path(__file__).with_name("cartoon.jpg")
 
 
